@@ -1,8 +1,8 @@
-# خروجی‌های داده در گیت نگه نمی‌داریم
-data/*.csv
-
 # پایتون
 __pycache__/
 *.pyc
 .venv/
 venv/
+
+# تست
+.pytest_cache/
