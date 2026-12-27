@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Repo Pulse · zeinabsheikhi</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="dashboard.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap row">
+      <strong class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 17h7l5-13 5 24 5-15 2 4h4"/></svg>Repo Pulse</strong>
+      <a href="https://github.com/zeinabsheikhi" class="profile"><img src="https://github.com/zeinabsheikhi.png?size=72" width="32" height="32" alt="">@zeinabsheikhi ↗</a>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="row heading">
+      <div>
+        <h1>Overview</h1>
+        <div id="status" role="status">Connecting to GitHub…</div>
+      </div>
+      <button id="refresh"><svg viewBox="0 0 24 24"><path d="M20 10a8 8 0 1 0-1 6M20 4v6h-6"/></svg>Refresh</button>
+    </div>
+    <section class="metrics" aria-label="Public GitHub statistics">
+      <article><svg viewBox="0 0 24 24"><path d="m12 2 3 6.5 7 1-5 5 .9 7-5.9-3.4-6 3.4 1-7-5-5 7-1Z"/></svg>Total stars<b id="stars">—</b></article>
+      <article><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 21v-2a7 5 0 0 1 14 0v2M16 4a4 4 0 0 1 0 8m2 3q4 1 4 6"/></svg>Followers<b id="followers">—</b></article>
+      <article><svg viewBox="0 0 24 24"><path d="M5 18V5q0-2 2-2h12v18H7a2 2 0 0 1 0-4h12M9 7h6"/></svg>Public repos<b id="repos">—</b></article>
+      <article><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M2 12h5m10 0h5"/></svg>Commits · 30d<b id="commits">—</b></article>
+    </section>
+    <div class="charts">
+      <section>
+        <div class="row"><h2>Star history</h2><small>Last 30 days</small></div>
+        <div id="history"></div>
+        <small id="coverage"></small>
+      </section>
+      <section>
+        <h2>Languages</h2>
+        <div id="languages"></div>
+        <small>By primary language per repository</small>
+      </section>
+    </div>
+    <section class="list">
+      <div class="row">
+        <h2>Repositories</h2>
+        <select id="sort" aria-label="Sort repositories">
+          <option value="updated">Recently updated</option>
+          <option value="stars">Most stars</option>
+          <option value="size">Largest size</option>
+        </select>
+      </div>
+      <table>
+        <thead><tr><th>Repository</th><th>Language</th><th>Size</th><th>Stars</th><th>Forks</th><th>Updated</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </section>
+  </main>
+</body>
+</html>
